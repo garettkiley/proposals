@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T21:34:55.907945+00:00",
+  "generated_at": "2026-12-27T23:54:18.707935+00:00",
   "site": "https://proposal.royalauthoritygames.com",
   "decks": [
     {
@@ -37,8 +37,8 @@
       "pages_branch": "main",
       "pages_path": "/",
       "source_sha": "9993b8baae1b400d9d9d2d1320a1eed5521b8304",
-      "published_etag": "\"6b3124d4-912b\"",
-      "published_last_modified": "Sun, 27 Dec 2026 14:46:44 GMT",
+      "published_etag": "\"6b3124d6-912b\"",
+      "published_last_modified": "Sun, 27 Dec 2026 14:46:46 GMT",
       "files_copied": 171,
       "text_files_rewritten": 1,
       "index_sha256": "d3234a3dd54adb87dc2b7eec4a601e6100aecb96db261f68eece66e71c6a0687",
@@ -51,8 +51,8 @@
       "pages_branch": "main",
       "pages_path": "/",
       "source_sha": "37b7ce383b32aec9133fffbf7e3f88259e28e493",
-      "published_etag": "\"6b3183b4-98d6\"",
-      "published_last_modified": "Sun, 27 Dec 2026 21:31:32 GMT",
+      "published_etag": "\"6b31848c-98c2\"",
+      "published_last_modified": "Sun, 27 Dec 2026 21:35:08 GMT",
       "files_copied": 174,
       "text_files_rewritten": 1,
       "index_sha256": "f8f279247c21c02d4f3ba9ab8e842153ac0ff21fd2d86b31a9896bce401492fa",
