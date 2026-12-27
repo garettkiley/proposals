@@ -1,0 +1,62 @@
+{
+  "generated_at": "2026-12-27T14:44:48.339130+00:00",
+  "site": "https://proposal.royalauthoritygames.com",
+  "decks": [
+    {
+      "slug": "terraria",
+      "repo": "garettkiley/terraria-tcg-pitch-deck",
+      "published": "https://garettkiley.github.io/terraria-tcg-pitch-deck/",
+      "pages_branch": "main",
+      "pages_path": "/",
+      "source_sha": "3230a8e337029a1c18c9a7ff3d29ebad7b3b5762",
+      "published_etag": "\"6b303f7d-fbbc\"",
+      "published_last_modified": "Sat, 26 Dec 2026 22:28:13 GMT",
+      "files_copied": 240,
+      "text_files_rewritten": 0,
+      "index_sha256": "d9c688597b8c981ff3b51224feb0ef955d0fb17ec6e96d232b86e909bc51d2a6",
+      "og_image": "https://proposal.royalauthoritygames.com/terraria/assets/og-terraria-tcg.jpg"
+    },
+    {
+      "slug": "valheim",
+      "repo": "garettkiley/valheim-tcg-pitch-deck",
+      "published": "https://garettkiley.github.io/valheim-tcg-pitch-deck/",
+      "pages_branch": "main",
+      "pages_path": "/",
+      "source_sha": "63ee8d6471f5c619161143c03d4953e1bbfb294b",
+      "published_etag": "\"6b312114-d163\"",
+      "published_last_modified": "Sun, 27 Dec 2026 14:30:44 GMT",
+      "files_copied": 176,
+      "text_files_rewritten": 1,
+      "index_sha256": "965372fde0a800a9b4bbca07555acb8390613865ccf8abc220444cb8d017f3f9",
+      "og_image": "https://proposal.royalauthoritygames.com/valheim/assets/og-valheim-tcg.jpg"
+    },
+    {
+      "slug": "slay-the-spire",
+      "repo": "garettkiley/slay-the-spire-tcg-pitch-deck",
+      "published": "https://garettkiley.github.io/slay-the-spire-tcg-pitch-deck/",
+      "pages_branch": "main",
+      "pages_path": "/",
+      "source_sha": "449cbc1a9e5f3369a29dbda2f2c8c33f2ac786a7",
+      "published_etag": "\"6b31208e-9088\"",
+      "published_last_modified": "Sun, 27 Dec 2026 14:28:30 GMT",
+      "files_copied": 171,
+      "text_files_rewritten": 1,
+      "index_sha256": "8a9d6544aae445f30cdac2e0fa52c0e28de1ede5c1353b942d6a152dfe43f5df",
+      "og_image": "https://proposal.royalauthoritygames.com/slay-the-spire/assets/og-slay-the-spire-tcg.jpg"
+    },
+    {
+      "slug": "neon-odyssey",
+      "repo": "garettkiley/neon-odyssey-tcg-pitch-deck",
+      "published": "https://garettkiley.github.io/neon-odyssey-tcg-pitch-deck/",
+      "pages_branch": "main",
+      "pages_path": "/",
+      "source_sha": "0747bb5ae9d81efb591c4885ce1e2bf8a7fb2900",
+      "published_etag": "\"6b3123fb-94a9\"",
+      "published_last_modified": "Sun, 27 Dec 2026 14:43:07 GMT",
+      "files_copied": 144,
+      "text_files_rewritten": 1,
+      "index_sha256": "3851d98b213a8c5678066fa9292742b2870a9f4818575dc1a69f8de089a557d4",
+      "og_image": "https://proposal.royalauthoritygames.com/neon-odyssey/assets/og-neon-odyssey-tcg.jpg"
+    }
+  ]
+}
