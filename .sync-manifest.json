@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T19:46:55.400780+00:00",
+  "generated_at": "2026-12-27T20:05:58.395741+00:00",
   "site": "https://proposal.royalauthoritygames.com",
   "decks": [
     {
@@ -9,11 +9,11 @@
       "pages_branch": "main",
       "pages_path": "/",
       "source_sha": "09db01e103f34b9034ca5aa5de20e530a2c70eb6",
-      "published_etag": "\"6b3128eb-10829\"",
-      "published_last_modified": "Sun, 27 Dec 2026 15:04:11 GMT",
+      "published_etag": "\"6b3128ee-10829\"",
+      "published_last_modified": "Sun, 27 Dec 2026 15:04:14 GMT",
       "files_copied": 242,
       "text_files_rewritten": 1,
-      "index_sha256": "7e3a50ff1064431619eaa92d690527ff25255b95c50d07c543ce2b296dbc47fd",
+      "index_sha256": "d30de898a525ceb33c70ee6baf72a3dbe449f02a60c55bfcbb46710f1e45872f",
       "og_image": "https://proposal.royalauthoritygames.com/terraria/assets/og-terraria-tcg.jpg"
     },
     {
@@ -23,11 +23,11 @@
       "pages_branch": "main",
       "pages_path": "/",
       "source_sha": "ba005496cacce1bf9c9b6281e362da9446aae84a",
-      "published_etag": "\"6b312988-d2f7\"",
-      "published_last_modified": "Sun, 27 Dec 2026 15:06:48 GMT",
+      "published_etag": "\"6b312989-d2f7\"",
+      "published_last_modified": "Sun, 27 Dec 2026 15:06:49 GMT",
       "files_copied": 176,
       "text_files_rewritten": 1,
-      "index_sha256": "b2832486f4f97a920b446d79e0d44db39c8d93f8f2f6a4d2d999f71e3db0e8b3",
+      "index_sha256": "465548735963742bf71be406b927a4c8dafb429fc6427942a2156c28187b5746",
       "og_image": "https://proposal.royalauthoritygames.com/valheim/assets/og-valheim-tcg.jpg"
     },
     {
