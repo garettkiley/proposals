@@ -1,0 +1,20 @@
+@font-face{font-family:'Barlow';src:url('fonts/Barlow-BlackItalic.ttf');font-weight:900;font-style:italic;font-display:swap}
+/* Neon Odyssey revamp preview: Alex full-art template language carried into the page */
+.tcard{aspect-ratio:5/7;border-radius:14px}
+.tcard img,.tcard .glare,.tcard .sweep,.tcard.chase::after{border-radius:14px}
+.hero-fan img,.hero-fan-m img{border-radius:10px}
+/* oversized angled lettering for the highlighted line of each heading, like the card names */
+h2 .y{display:inline-block;font-family:'Barlow','Russo One',sans-serif;font-weight:900;font-style:italic;text-transform:uppercase;letter-spacing:.01em;
+ transform:rotate(-2deg);background:linear-gradient(180deg,#fff4ff 8%,#ff7ae0 48%,#8f22b8 92%);-webkit-background-clip:text;background-clip:text;color:transparent;
+ filter:drop-shadow(0 3px 0 #0b1022) drop-shadow(0 8px 12px rgba(0,0,0,.55));padding:0 .08em}
+/* angled ribbon kickers, like the card subtitle ribbon */
+.k{display:inline-flex;align-items:center;gap:10px;padding:7px 22px 6px;transform:rotate(-2deg);clip-path:polygon(3% 0,100% 0,97% 100%,0 100%);
+ background:linear-gradient(90deg,#ff4fc0,#1d0d44 26%,#1d0d44 74%,#36e3ff);color:#fff}
+/* product tiles: cut-corner neon frames echoing the card text panel */
+.sku{clip-path:polygon(0 18px,18px 0,100% 0,100% calc(100% - 18px),calc(100% - 18px) 100%,0 100%);border-radius:0}
+.sku figcaption b{font-family:'Barlow',sans-serif;font-weight:900;font-style:italic;text-transform:uppercase;font-size:24px;letter-spacing:.01em}
+/* tag-below: tier pill sits under the card so the card footer stays readable */
+.tcard .tag{bottom:-36px}
+.card-grid{row-gap:62px!important}
+/* grid-caption-gap: keep the tier pills under the second row clear of the caption below */
+.card-grid{margin-bottom:58px!important}

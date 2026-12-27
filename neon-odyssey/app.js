@@ -113,7 +113,7 @@ function tagCards(){
     var tag = t.querySelector('.tag'); var tx = tag ? tag.textContent.toLowerCase() : '';
     var fx = 'std';
     if (tx.indexOf('rainbow') > -1) fx = 'holo';
-    else if (tx.indexOf('borderless') > -1) fx = 'full';
+    else if (tx.indexOf('etched') > -1) fx = 'full';
     else if (tx.indexOf('cosmic') > -1) fx = 'cosmic';
     else if (tx.indexOf('chrome') > -1) fx = 'relic';
     else if (tx.indexOf('24k') > -1) fx = 'gold';
@@ -170,7 +170,7 @@ if (hud) {
       perk:'Saurian Gridrunner who slices through the Hypergrid.', synergy:'Schematic value. Hypercoder digs for Schematics and Bounties, and discounted upgrades keep the Squadron online.',
       act:1, intent:1, notes:2 },
     { id:'ko', name:'Ko Tetsutora', color:'#24e5ff', rgb:'36,229,255', relic:'assets/art/hud-ko.webp', relicName:'Renegade Enforcer',
-      perk:'Raizo Renegade Enforcer with a heavy cannon.', synergy:'Overdrive assault. Dock Ko into a Mech, flip to Overdrive, and push damage straight into enemy Shields.',
+      perk:'Raizo Renegade Enforcer who wields a spiked Kanabō.', synergy:'Overdrive assault. Dock Ko into a Mech, flip to Overdrive, and push damage straight into enemy Shields.',
       act:2, intent:1, notes:2 },
     { id:'pixel', name:'Pixel Pop', color:'#ffd15c', rgb:'255,209,92', relic:'assets/art/hud-pixel.webp', relicName:'Holostar Icon',
       perk:'Glowblin Holostar Icon and starfighter pilot.', synergy:'Harmony support. Holostar draw keeps the hand full, and docked starfighters gain steady bonus power.',
@@ -181,7 +181,7 @@ if (hud) {
     { name:'Overdrive', detail:'Full throttle. Overdrive triggers boost Starfighter attack and discount burst effects.', icon:'atk' }
   ];
   var ACTS = [
-    { n:'Sector 1', name:'Titan IX' }, { n:'Sector 2', name:'Goro' }, { n:'Sector 3', name:'Astrovega' }, { n:'Sector 4', name:'Prismatic Pathway' }
+    { n:'Sector 1', name:'Titan IX' }, { n:'Sector 2', name:'Goro' }, { n:'Sector 3', name:'Astrovega' }, { n:'Sector 4', name:'Prismara' }
   ];
   var ICONS = {
     atk:'<svg viewBox="0 0 48 48" aria-hidden="true"><path d="M26 3 L10 27 h11 l-3 18 18-26 H25 z" fill="#ff2e93" stroke="#ffd6ec" stroke-width="1.8" stroke-linejoin="round"/></svg>',

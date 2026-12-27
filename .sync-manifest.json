@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T20:05:58.395741+00:00",
+  "generated_at": "2026-12-27T21:21:55.727165+00:00",
   "site": "https://proposal.royalauthoritygames.com",
   "decks": [
     {
@@ -23,8 +23,8 @@
       "pages_branch": "main",
       "pages_path": "/",
       "source_sha": "ba005496cacce1bf9c9b6281e362da9446aae84a",
-      "published_etag": "\"6b312989-d2f7\"",
-      "published_last_modified": "Sun, 27 Dec 2026 15:06:49 GMT",
+      "published_etag": "\"6b312988-d2f7\"",
+      "published_last_modified": "Sun, 27 Dec 2026 15:06:48 GMT",
       "files_copied": 176,
       "text_files_rewritten": 1,
       "index_sha256": "465548735963742bf71be406b927a4c8dafb429fc6427942a2156c28187b5746",
@@ -50,12 +50,12 @@
       "published": "https://garettkiley.github.io/neon-odyssey-tcg-pitch-deck/",
       "pages_branch": "main",
       "pages_path": "/",
-      "source_sha": "e7cca8cf966a7073691745182dbfbff6b3c08ea6",
-      "published_etag": "\"6b312ac6-9659\"",
-      "published_last_modified": "Sun, 27 Dec 2026 15:12:06 GMT",
-      "files_copied": 144,
+      "source_sha": "9e301fb3b515dd893ff0d9b3ee0e5c8b7e4c1450",
+      "published_etag": "\"6b312ac4-9659\"",
+      "published_last_modified": "Sun, 27 Dec 2026 15:12:04 GMT",
+      "files_copied": 174,
       "text_files_rewritten": 1,
-      "index_sha256": "5a1853d29943e16f1d9456a6509f3615e2b845e201bcc6e5d56993259769e3eb",
+      "index_sha256": "29ac432cf6d4962f64a3b031481ad238a89a8f8f929e5ae7740d4bc40caa2eda",
       "og_image": "https://proposal.royalauthoritygames.com/neon-odyssey/assets/og-neon-odyssey-tcg.jpg"
     }
   ]
