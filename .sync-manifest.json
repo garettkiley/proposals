@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T14:54:22.944124+00:00",
+  "generated_at": "2026-12-27T15:12:16.847326+00:00",
   "site": "https://proposal.royalauthoritygames.com",
   "decks": [
     {
@@ -8,12 +8,12 @@
       "published": "https://garettkiley.github.io/terraria-tcg-pitch-deck/",
       "pages_branch": "main",
       "pages_path": "/",
-      "source_sha": "f1309f7ef61e97cba3dfbc7da29cfc48f3013442",
-      "published_etag": "\"6b3124a8-10426\"",
-      "published_last_modified": "Sun, 27 Dec 2026 14:46:00 GMT",
-      "files_copied": 240,
-      "text_files_rewritten": 0,
-      "index_sha256": "36f7f98a098d6975a1c393f4c12044f40e1500f50585dde34bfc2336ee930126",
+      "source_sha": "09db01e103f34b9034ca5aa5de20e530a2c70eb6",
+      "published_etag": "\"6b3128ee-10829\"",
+      "published_last_modified": "Sun, 27 Dec 2026 15:04:14 GMT",
+      "files_copied": 242,
+      "text_files_rewritten": 1,
+      "index_sha256": "7e3a50ff1064431619eaa92d690527ff25255b95c50d07c543ce2b296dbc47fd",
       "og_image": "https://proposal.royalauthoritygames.com/terraria/assets/og-terraria-tcg.jpg"
     },
     {
@@ -22,12 +22,12 @@
       "published": "https://garettkiley.github.io/valheim-tcg-pitch-deck/",
       "pages_branch": "main",
       "pages_path": "/",
-      "source_sha": "a92fff649c42774e4db1f5780cba82edab2f7103",
-      "published_etag": "\"6b312554-d2fe\"",
-      "published_last_modified": "Sun, 27 Dec 2026 14:48:52 GMT",
+      "source_sha": "ba005496cacce1bf9c9b6281e362da9446aae84a",
+      "published_etag": "\"6b312988-d2f7\"",
+      "published_last_modified": "Sun, 27 Dec 2026 15:06:48 GMT",
       "files_copied": 176,
       "text_files_rewritten": 1,
-      "index_sha256": "7238e58c895024eb67d3eb82073896b804dfebb3ef49aab5a03c31c5e1de609d",
+      "index_sha256": "b2832486f4f97a920b446d79e0d44db39c8d93f8f2f6a4d2d999f71e3db0e8b3",
       "og_image": "https://proposal.royalauthoritygames.com/valheim/assets/og-valheim-tcg.jpg"
     },
     {
@@ -50,12 +50,12 @@
       "published": "https://garettkiley.github.io/neon-odyssey-tcg-pitch-deck/",
       "pages_branch": "main",
       "pages_path": "/",
-      "source_sha": "a931f31ec49e08c8e5d4a483598cff10d1938628",
-      "published_etag": "\"6b3124f3-9526\"",
-      "published_last_modified": "Sun, 27 Dec 2026 14:47:15 GMT",
+      "source_sha": "e7cca8cf966a7073691745182dbfbff6b3c08ea6",
+      "published_etag": "\"6b312ac4-9659\"",
+      "published_last_modified": "Sun, 27 Dec 2026 15:12:04 GMT",
       "files_copied": 144,
       "text_files_rewritten": 1,
-      "index_sha256": "42e2823f00aae2d92779af1485149119fe7734c2508185cb58c6ed43c2bfa471",
+      "index_sha256": "5a1853d29943e16f1d9456a6509f3615e2b845e201bcc6e5d56993259769e3eb",
       "og_image": "https://proposal.royalauthoritygames.com/neon-odyssey/assets/og-neon-odyssey-tcg.jpg"
     }
   ]

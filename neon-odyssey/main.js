@@ -27,7 +27,7 @@ var insp = { img:'ci-img', tier:'ci-tier', rarity:'ci-rarity', name:'ci-name', r
 Object.keys(insp).forEach(function(k){ insp[k] = document.getElementById(insp[k]); });
 function show(c, el){
   if (!c || !insp.img) return;
-  insp.img.src = 'assets/cards/' + c.slug + '.jpg'; insp.img.alt = c.name + ' card';
+  insp.img.src = 'assets/cards/' + c.slug + '.jpg?v=11'; insp.img.alt = c.name + ' card';
   insp.tier.textContent = c.tier; insp.rarity.textContent = c.rarity; insp.name.textContent = c.name; insp.role.textContent = c.role;
   insp.cost.textContent = c.cost; insp.left.textContent = c.left; insp.right.textContent = c.right;
   insp.tt.textContent = c.trigTitle; insp.tp.textContent = c.text; insp.lore.textContent = c.lore;
@@ -37,7 +37,7 @@ if (grid) {
   D.cards.forEach(function(c, i){
     var t = document.createElement('div');
     var GC = {'Standard':'#cdbfa5','Rainbow Holo Foil':'#9fe3ff','Borderless Full Art':'#e2b04f','Chase':'#ffdf96'}; t.className = 'tcard rv' + (c.group === 'Chase' ? ' chase' : ''); t.style.setProperty('--tc', GC[c.group] || '#e2b04f'); t.style.setProperty('--d', i % 4); t.setAttribute('aria-label', c.name + ' · ' + c.tier.split(' · ')[1]);
-    t.innerHTML = '<img src="assets/cards/web/' + c.slug + '.webp?v=' + (['ko-tetsutora','rhapsody-crew'].indexOf(c.slug) >= 0 ? '4' : (['pyke-starfall','ophelia-kalos'].indexOf(c.slug) >= 0 ? '2' : '1')) + '" alt="' + c.name + ' sample card" loading="lazy" width="600" height="800"><span class="glare"></span><span class="tag">' + c.tier.split(' · ')[1].replace('Serialized 001/100 24K Gold Full Art','24K Gold 001/100').replace('Prismatic Relic Etched','Relic Etched') + '</span>';
+    t.innerHTML = '<img src="assets/cards/web/' + c.slug + '.webp?v=11" alt="' + c.name + ' sample card" loading="lazy" width="900" height="1200"><span class="glare"></span><span class="tag">' + c.tier.split(' · ')[1].replace('Serialized 001/100 24K Gold Full Art','24K Gold 001/100').replace('Prismatic Relic Etched','Relic Etched') + '</span>';
     t.addEventListener('click', function(){ show(c, t); });
     t.addEventListener('keydown', function(e){ if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); show(c, t); } });
     t.addEventListener('pointermove', function(e){
