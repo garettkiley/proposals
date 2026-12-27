@@ -35,7 +35,7 @@ DECKS = [
         "og_image": "assets/og-terraria-tcg.jpg",
         "logo": "assets/terraria-logo.png",
         "og_title": "Terraria: Trading Card Game Proposal",
-        "og_description": "A Terraria Trading Card Game licensing proposal prepared for Re-Logic and Bits + Pixels.",
+        "og_description": "A Terraria Trading Card Game concept proposal prepared for Re-Logic and Bits + Pixels.",
     },
     {
         "slug": "valheim",
@@ -45,7 +45,7 @@ DECKS = [
         "og_image": "assets/og-valheim-tcg.jpg",
         "logo": "assets/official/logo-valheim.png",
         "og_title": "Valheim: Trading Card Game Proposal",
-        "og_description": "An official Valheim: The Trading Card Game licensing proposal prepared for Iron Gate Studio and Coffee Stain Publishing.",
+        "og_description": "A Valheim Trading Card Game concept proposal prepared for Iron Gate Studio and Coffee Stain Publishing.",
     },
     {
         "slug": "slay-the-spire",
@@ -215,6 +215,14 @@ def rewrite_tree(deck_dir: Path) -> int:
     return changed
 
 
+def validate_share_description(slug: str, description: str) -> None:
+    lowered = description.lower()
+    if "concept proposal" not in lowered:
+        raise RuntimeError(f"{slug} share description must say concept proposal: {description}")
+    if "official" in lowered:
+        raise RuntimeError(f"{slug} share description must not call the proposal official: {description}")
+
+
 def ensure_meta(html: str, attr: str, key: str, value: str) -> str:
     pattern = re.compile(
         rf'<meta\s+[^>]*{attr}=["\']{re.escape(key)}["\'][^>]*>',
@@ -279,6 +287,7 @@ def make_terraria_og(deck_dir: Path) -> None:
 
 
 def ensure_sharing_tags(deck: dict, deck_dir: Path) -> None:
+    validate_share_description(deck["slug"], deck["og_description"])
     index = deck_dir / "index.html"
     html = index.read_text(encoding="utf-8")
     branded = f"{SITE_ORIGIN}/{deck['slug']}/"
@@ -300,6 +309,15 @@ def ensure_sharing_tags(deck: dict, deck_dir: Path) -> None:
     html = ensure_meta(html, "name", "twitter:title", deck["og_title"])
     html = ensure_meta(html, "name", "twitter:description", deck["og_description"])
     html = ensure_meta(html, "name", "twitter:image", og_image)
+    for attr, key in (("property", "og:description"), ("name", "twitter:description")):
+        match = re.search(
+            rf'<meta\s+[^>]*{attr}=["\']{re.escape(key)}["\'][^>]*content=["\']([^"\']+)["\']',
+            html,
+            re.IGNORECASE,
+        )
+        if not match:
+            raise RuntimeError(f"{deck['slug']} is missing {key} after sync")
+        validate_share_description(deck["slug"], match.group(1))
     # Keep IP favicons on the branded host; never fall back to a publisher logo.
     if deck["slug"] != "terraria":
         icon_match = re.search(r'<link rel="icon" href="([^"]+)"', html)

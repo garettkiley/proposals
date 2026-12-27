@@ -16,7 +16,8 @@ from playwright.sync_api import sync_playwright
 
 ROOT = Path(__file__).resolve().parents[1]
 SITE_ORIGIN = "https://proposal.royalauthoritygames.com"
-TRACKING_HOST = "ntfy.adminforge.de"
+TRACKING_HOST = "docs.google.com"
+TRACKING_ENDPOINT = "https://docs.google.com/forms/d/e/1FAIpQLSerH9TJMAbpmtCKnDBHps0cnnRdG-SYGaHZzHLEgR3hteR7jw/formResponse"
 DECKS = [
     {
         "slug": "terraria",
@@ -26,6 +27,7 @@ DECKS = [
         "consent": "I agree that my email address and reading activity on this proposal may be recorded, so Royal Authority Games can follow up.",
         "og_must_include": "terraria",
         "forbidden_og": ["royal-authority", "rising-empire", "rag-logo"],
+        "og_description": "A Terraria Trading Card Game concept proposal prepared for Re-Logic and Bits + Pixels.",
     },
     {
         "slug": "valheim",
@@ -35,6 +37,7 @@ DECKS = [
         "consent": "I agree that my email address and reading activity on this proposal may be recorded, so Royal Authority Games can follow up.",
         "og_must_include": "og-valheim-tcg.jpg",
         "forbidden_og": ["royal-authority", "rising-empire"],
+        "og_description": "A Valheim Trading Card Game concept proposal prepared for Iron Gate Studio and Coffee Stain Publishing.",
     },
     {
         "slug": "slay-the-spire",
@@ -44,6 +47,7 @@ DECKS = [
         "consent": "I agree that my email address and reading activity on this proposal may be recorded, so Royal Authority Games can follow up.",
         "og_must_include": "og-slay-the-spire-tcg.jpg",
         "forbidden_og": ["royal-authority", "rising-empire"],
+        "og_description": "A Slay the Spire Trading Card Game concept proposal prepared for Mega Crit.",
     },
     {
         "slug": "neon-odyssey",
@@ -53,6 +57,7 @@ DECKS = [
         "consent": "I agree that my email address and reading activity on this proposal may be recorded, so Royal Authority Games can follow up.",
         "og_must_include": "og-neon-odyssey-tcg.jpg",
         "forbidden_og": ["royal-authority", "rising-empire"],
+        "og_description": "A Neon Odyssey Trading Card Game concept proposal prepared for Avantris Entertainment.",
     },
 ]
 VIEWPORTS = [("desktop", 1440, 900), ("mobile", 390, 844)]
@@ -120,7 +125,21 @@ def check_static_files() -> None:
         og_url = re.search(r'property="og:url" content="([^"]+)"', html)
         if not og_url or og_url.group(1) != f"{SITE_ORIGIN}/{deck['slug']}/":
             fail(f"{deck['slug']} og:url is not branded")
-        if "ntfy.adminforge.de" not in html:
+        share_descriptions = re.findall(
+            r'(?:og:description|twitter:description)" content="([^"]+)"',
+            html,
+        )
+        if len(share_descriptions) < 2:
+            fail(f"{deck['slug']} is missing og:description or twitter:description")
+        for description in share_descriptions:
+            if description != deck["og_description"]:
+                fail(f"{deck['slug']} share description mismatch: {description}")
+            lowered = description.lower()
+            if "concept proposal" not in lowered:
+                fail(f"{deck['slug']} share description must say concept proposal: {description}")
+            if "official" in lowered:
+                fail(f"{deck['slug']} share description must not call the proposal official: {description}")
+        if TRACKING_ENDPOINT not in html:
             fail(f"{deck['slug']} tracking endpoint is missing")
         if "?r=" not in html and "q.get('r')" not in html and 'q.get("r")' not in html:
             fail(f"{deck['slug']} referral query handling is missing")
@@ -181,7 +200,7 @@ def run_browser_checks(base: str) -> None:
 
                 def handle_route(route, request):
                     host = urlparse(request.url).hostname or ""
-                    if host == TRACKING_HOST or TRACKING_HOST in request.url:
+                    if host == TRACKING_HOST or TRACKING_ENDPOINT in request.url:
                         blocked.append(request.url)
                         route.abort()
                         return
