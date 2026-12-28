@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T01:07:13.526236+00:00",
+  "generated_at": "2026-12-28T01:34:22.271663+00:00",
   "site": "https://proposal.royalauthoritygames.com",
   "decks": [
     {
@@ -9,8 +9,8 @@
       "pages_branch": "main",
       "pages_path": "/",
       "source_sha": "09db01e103f34b9034ca5aa5de20e530a2c70eb6",
-      "published_etag": "\"6b3128ee-10829\"",
-      "published_last_modified": "Sun, 27 Dec 2026 15:04:14 GMT",
+      "published_etag": "\"6b3128eb-10829\"",
+      "published_last_modified": "Sun, 27 Dec 2026 15:04:11 GMT",
       "files_copied": 242,
       "text_files_rewritten": 1,
       "index_sha256": "d30de898a525ceb33c70ee6baf72a3dbe449f02a60c55bfcbb46710f1e45872f",
@@ -36,12 +36,12 @@
       "published": "https://garettkiley.github.io/slay-the-spire-tcg-pitch-deck/",
       "pages_branch": "main",
       "pages_path": "/",
-      "source_sha": "71e101af4389029f81f48284e2a66d1e173357e4",
-      "published_etag": "\"6b31b618-91c9\"",
-      "published_last_modified": "Mon, 28 Dec 2026 01:06:32 GMT",
+      "source_sha": "bf443797d0ca2cdf270731d8d016aed1f4b0a379",
+      "published_etag": "\"6b31bc75-9265\"",
+      "published_last_modified": "Mon, 28 Dec 2026 01:33:41 GMT",
       "files_copied": 199,
       "text_files_rewritten": 1,
-      "index_sha256": "4efa5a8e44b999f3b464675176b683d5512171331839a99b946ec142f1d4bd0c",
+      "index_sha256": "c9ea2c83c3f2f2ae1b9e300fb784e13879c29644e2ed5b3822fd0023fdac50d4",
       "og_image": "https://proposal.royalauthoritygames.com/slay-the-spire/assets/og-slay-the-spire-tcg.jpg"
     },
     {
