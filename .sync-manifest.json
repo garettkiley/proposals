@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T00:09:31.604705+00:00",
+  "generated_at": "2026-12-28T00:17:14.305121+00:00",
   "site": "https://proposal.royalauthoritygames.com",
   "decks": [
     {
@@ -22,12 +22,12 @@
       "published": "https://garettkiley.github.io/valheim-tcg-pitch-deck/",
       "pages_branch": "main",
       "pages_path": "/",
-      "source_sha": "280df21b7de25159ed7388f93d1acbb4b5af889f",
-      "published_etag": "\"6b312989-d2f7\"",
-      "published_last_modified": "Sun, 27 Dec 2026 15:06:49 GMT",
+      "source_sha": "ff664ba0f8db15d9b5d00da34b8c3599af7c13a8",
+      "published_etag": "\"6b31a8c3-d2f8\"",
+      "published_last_modified": "Mon, 28 Dec 2026 00:09:39 GMT",
       "files_copied": 176,
       "text_files_rewritten": 1,
-      "index_sha256": "31bd6cec060fd59cf76c6b192cb159b4ec026e27545167f8cd8318e879bcc49c",
+      "index_sha256": "916ab47572c2fca532d8ed92b908963b3fdfe44cd383fbef7c6af075f818ae23",
       "og_image": "https://proposal.royalauthoritygames.com/valheim/assets/og-valheim-tcg.jpg"
     },
     {
@@ -36,12 +36,12 @@
       "published": "https://garettkiley.github.io/slay-the-spire-tcg-pitch-deck/",
       "pages_branch": "main",
       "pages_path": "/",
-      "source_sha": "9993b8baae1b400d9d9d2d1320a1eed5521b8304",
-      "published_etag": "\"6b3124d4-912b\"",
-      "published_last_modified": "Sun, 27 Dec 2026 14:46:44 GMT",
-      "files_copied": 171,
+      "source_sha": "f4bc36cf2f7ca7a54c19c421f687c8fd6028d837",
+      "published_etag": "\"6b31aa7f-91c9\"",
+      "published_last_modified": "Mon, 28 Dec 2026 00:17:03 GMT",
+      "files_copied": 199,
       "text_files_rewritten": 1,
-      "index_sha256": "d3234a3dd54adb87dc2b7eec4a601e6100aecb96db261f68eece66e71c6a0687",
+      "index_sha256": "7ca1a4ead9fb67a8088a6a4c42885366c9e53c91455e7d915fc47379de0c6be8",
       "og_image": "https://proposal.royalauthoritygames.com/slay-the-spire/assets/og-slay-the-spire-tcg.jpg"
     },
     {
