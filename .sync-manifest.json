@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T00:19:15.713878+00:00",
+  "generated_at": "2026-12-28T00:29:54.207772+00:00",
   "site": "https://proposal.royalauthoritygames.com",
   "decks": [
     {
@@ -9,8 +9,8 @@
       "pages_branch": "main",
       "pages_path": "/",
       "source_sha": "09db01e103f34b9034ca5aa5de20e530a2c70eb6",
-      "published_etag": "\"6b3128eb-10829\"",
-      "published_last_modified": "Sun, 27 Dec 2026 15:04:11 GMT",
+      "published_etag": "\"6b3128ee-10829\"",
+      "published_last_modified": "Sun, 27 Dec 2026 15:04:14 GMT",
       "files_copied": 242,
       "text_files_rewritten": 1,
       "index_sha256": "d30de898a525ceb33c70ee6baf72a3dbe449f02a60c55bfcbb46710f1e45872f",
@@ -22,12 +22,12 @@
       "published": "https://garettkiley.github.io/valheim-tcg-pitch-deck/",
       "pages_branch": "main",
       "pages_path": "/",
-      "source_sha": "ff664ba0f8db15d9b5d00da34b8c3599af7c13a8",
-      "published_etag": "\"6b31aa8f-d2f9\"",
-      "published_last_modified": "Mon, 28 Dec 2026 00:17:19 GMT",
+      "source_sha": "ee6fc16d2bca983cbf6027bd6e383ea1bbb56e79",
+      "published_etag": "\"6b31ad63-d2f9\"",
+      "published_last_modified": "Mon, 28 Dec 2026 00:29:23 GMT",
       "files_copied": 176,
       "text_files_rewritten": 1,
-      "index_sha256": "916ab47572c2fca532d8ed92b908963b3fdfe44cd383fbef7c6af075f818ae23",
+      "index_sha256": "a94eb3e72eb8ee397b2e495f0256afb2ed1727fe3626dcfefdca05b33fedafae",
       "og_image": "https://proposal.royalauthoritygames.com/valheim/assets/og-valheim-tcg.jpg"
     },
     {
