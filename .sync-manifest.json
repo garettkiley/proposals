@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T02:45:46.873505+00:00",
+  "generated_at": "2026-12-28T02:53:41.609975+00:00",
   "site": "https://proposal.royalauthoritygames.com",
   "decks": [
     {
@@ -36,12 +36,12 @@
       "published": "https://garettkiley.github.io/slay-the-spire-tcg-pitch-deck/",
       "pages_branch": "main",
       "pages_path": "/",
-      "source_sha": "b4eefc38c0d37261442c2b38b8b54d643ad2ed97",
-      "published_etag": "\"6b31c739-9267\"",
-      "published_last_modified": "Mon, 28 Dec 2026 02:19:37 GMT",
+      "source_sha": "472b8026bd3ca423e7e364864149aab650818e4b",
+      "published_etag": "\"6b31cd58-9267\"",
+      "published_last_modified": "Mon, 28 Dec 2026 02:45:44 GMT",
       "files_copied": 218,
       "text_files_rewritten": 1,
-      "index_sha256": "2d170eb1b5654d6b0f15aa0745f603879b7148d3c468768f64d57508ca17b275",
+      "index_sha256": "55b277f068a41afe1d58665f0d5112688f130427830382618615a491f2ff5c5d",
       "og_image": "https://proposal.royalauthoritygames.com/slay-the-spire/assets/og-slay-the-spire-tcg.jpg"
     },
     {
